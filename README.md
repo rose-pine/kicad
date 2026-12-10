@@ -9,7 +9,7 @@
 
 1. Download your preferred variant from [`dist`](dist)
 2. In KiCad, open Preferences and select Colors under Schematic Editor
-3. Click `Open Theme Folder` and copy the downloaded file there
+3. Click `Open Theme Folder` (`Reveal Themes in Finder` on macOS) and copy the downloaded file there
 4. Restart KiCad
 5. Return to Colors and select `Rosé Pine`, `Rosé Pine Moon` or `Rosé Pine Dawn` from the Theme dropdown
 
